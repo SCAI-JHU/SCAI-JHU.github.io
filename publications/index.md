@@ -9,7 +9,9 @@ nav:
 
 {% include section.html %}
 
-{% include tags.html tags="embodied-ai,theory-of-mind,human-ai-cooperation,multi-agent-cooperation,social-learning,social-cognition,social-scene-understanding"%}
+<div class="tag-filter">
+{% include tags.html tags="embodied-ai,theory-of-mind,human-ai-cooperation,multi-agent-cooperation,social-learning,social-cognition,social-perception"%}
+</div>
  
 {% include search-box.html %}
 

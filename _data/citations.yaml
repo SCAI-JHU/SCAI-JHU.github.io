@@ -1216,7 +1216,6 @@
     link: https://social-interactions-mdp.github.io/
   tags:
   - Theory of Mind 
-  - Social Scene Understanding
 
 - title: "Social Interactions as Recursive MDPs"
   authors:
@@ -1235,7 +1234,6 @@
     link: https://social-mdp.github.io/
   tags:
   - Theory of Mind 
-  - Social Scene Understanding
 
 - title: "AGENT: A Benchmark for Core Psychological Reasoning"
   authors:
@@ -1312,7 +1310,7 @@
   - type: code
     link: https://github.com/MicroSTM/PHASE
   tags:
-  - Social Scene Understanding
+  - Social Perception
   - Theory of Mind 
   - Social Cognition
 
@@ -1333,7 +1331,7 @@
   - type: data
     link: https://osf.io/5sxuw/
   tags:
-  - Social Scene Understanding
+  - Social Perception
   - Social Cognition
 
 - title: "Exploring Biological Motion Perception in Two-stream Convolutional Neural Networks"
@@ -1363,7 +1361,7 @@
   buttons:
   - type: paper
     link: https://www.tshu.io/HeiderSimmel/CogSci20/Flatland_CogSci20.pdf
-  - Social Scene Understanding
+  - Social Perception
   - Theory of Mind
   - Social Cognition
   tags:
@@ -1590,7 +1588,7 @@
   - type: paper
     link: https://www.tshu.io/CERN/CERN.pdf
   tags:
-  - Social Scene Understanding
+  - Social Perception
 
 - title: "Learning Social Affordance Grammar from Videos: Transferring Human Interactions to Human-Robot Interactions"
   authors:
@@ -1661,4 +1659,4 @@
   - type: website
     link: https://www.tshu.io/AerialVideo/AerialVideo.html
   tags:
-  - Social Scene Understanding
+  - Social Perception

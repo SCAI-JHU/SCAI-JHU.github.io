@@ -12,6 +12,8 @@
   --gray: #808080;
   --dark-gray: #404040;
   --overlay: #00000020;
+  --tag-bg: #e0f2fe;
+  --tag-text: #075985;
 }
 [data-dark="true"] {
   --primary: #0795d9;
@@ -23,6 +25,8 @@
   --gray: #808080;
   --dark-gray: #b0b0b0;
   --overlay: #ffffff10;
+  --tag-bg: #0c3a52;
+  --tag-text: #bae6fd;
 }
 
 :root {

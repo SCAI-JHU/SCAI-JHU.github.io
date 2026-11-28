@@ -15,9 +15,9 @@
   max-width: 100%;
   margin: 0;
   padding: 5px 10px;
-  border-radius: 999px;
-  background: var(--secondary);
-  color: var(--text);
+  border-radius: 3px;
+  background: var(--tag-bg);
+  color: var(--tag-text);
   text-decoration: none;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -31,4 +31,21 @@
 
 .tag[data-active] {
   background: var(--light-gray);
+}
+
+// one-line topic filter at the top of the publications page
+.tag-filter .tags {
+  flex-wrap: nowrap;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.tag-filter .tag {
+  padding: 4px 6px;
+}
+
+@media (max-width: 1060px) {
+  .tag-filter .tags {
+    flex-wrap: wrap;
+  }
 }

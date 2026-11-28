@@ -69,7 +69,6 @@
           | join: ", "
           | markdownify
           | remove: "<p>" | remove: "</p>"
-          | replace: "*", "<sup>*</sup>"
           | replace: "†", "<sup>†</sup>"
           | default: "[no author info]"
         }}

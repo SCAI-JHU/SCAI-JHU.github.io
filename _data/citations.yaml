@@ -237,6 +237,22 @@
   tags:
   - Social Cognition
 
+- title: "Position: Foundation Models Need Digital Twin Representations"
+  authors:
+  - Yiqing Shen
+  - Hao Ding
+  - Lalithkumar Seenivasan
+  - Tianmin Shu
+  - Mathias Unberath
+  date: '2025-05-01'
+  publisher: arXiv preprint
+  image: ./images/publications/DigitalTwin.jpg
+  buttons:
+  - type: paper
+    link: https://arxiv.org/abs/2505.03798
+  tags:
+  - Embodied AI
+
 - title: "On Benchmarking Human-Like Intelligence in Machines"
   authors:
   - Lance Ying

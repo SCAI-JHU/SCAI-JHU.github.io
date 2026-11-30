@@ -92,6 +92,26 @@
     return [x, n, tags];
   };
 
+  // hide year headings (from list.html) that have no matching items under
+  // them, i.e. none of the elements between it and the next heading show
+  const updateYearHeadings = () => {
+    for (const heading of document.querySelectorAll(".list-year")) {
+      let visible = false;
+      let sibling = heading.nextElementSibling;
+      while (sibling && !sibling.matches(".list-year")) {
+        const items = sibling.matches(elementSelector)
+          ? [sibling]
+          : [...sibling.querySelectorAll(elementSelector)];
+        if (items.some((item) => item.style.display !== "none")) {
+          visible = true;
+          break;
+        }
+        sibling = sibling.nextElementSibling;
+      }
+      heading.style.display = visible ? "" : "none";
+    }
+  };
+
   // highlight search terms
   const highlightMatches = async ({ terms, phrases }) => {
     // make sure Mark library available
@@ -164,6 +184,7 @@
   const runSearch = (query = "") => {
     const parts = splitQuery(query);
     const [x, n] = filterElements(parts);
+    updateYearHeadings();
     updateSearchBox(query);
     updateInfoBox(query, x, n);
     updateTags(query);

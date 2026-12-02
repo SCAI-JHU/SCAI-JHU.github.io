@@ -1,3 +1,23 @@
+- title: "AfterMath: Predicting 3D World Motion from Human and Robot Actions"
+  authors:
+  - Suyu Ye\*
+  - Yash Jangir\*
+  - Tianmin Shu
+  - Homanga Bharadhwaj
+  date: '2026-12-01'
+  publisher: arXiv preprint
+  image: ./images/publications/AfterMath.jpg
+  video: ./images/publications/AfterMath.mp4
+  buttons:
+  - type: website
+    link: https://aftermathwm.github.io/
+  - type: code
+    link: https://github.com/aftermathwm/AfterMath
+  - type: models
+    link: https://huggingface.co/MichaelYe/aftermath
+  tags:
+  - Embodied AI
+
 - title: "NormGym: Evaluating Normative Competence through Social Interaction"
   authors:
   - Binze Li

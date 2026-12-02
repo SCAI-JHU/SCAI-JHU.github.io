@@ -20,6 +20,21 @@
   - Social Learning
   - Social Cognition
 
+- title: "Visual-Wi-Fi Navigation to Signal-Emitting Devices"
+  authors:
+  - Lihao Wang
+  - Tianjian Xu
+  - Tianmin Shu
+  - Renjie Zhao
+  date: '2026-10-08'
+  publisher: arXiv preprint
+  image: ./images/publications/VisualWiFiNav.jpg
+  buttons:
+  - type: paper
+    link: https://arxiv.org/abs/2610.12733
+  tags:
+  - Embodied AI
+
 - title: "Watch, Infer, Coordinate: Inferring Robot Partner Constraints for Zero-Shot Coordination"
   authors:
   - Suyu Ye

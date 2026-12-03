@@ -40,6 +40,36 @@
   - Social Learning
   - Social Cognition
 
+- title: "ThoughtTrace: Understanding User Thoughts in Real-World LLM Interactions"
+  authors:
+  - Chuanyang Jin
+  - Binze Li
+  - Haopeng Xie
+  - Cathy Mengying Fang
+  - Tianjian Li
+  - Shayne Longpre
+  - Hongxiang Gu
+  - Maximillian Chen
+  - Tianmin Shu
+  date: '2026-11-04'
+  publisher: arXiv preprint (<span style="color:red">Best Paper Award at ICML 2026 RLxF Workshop</span>)
+  image: ./images/publications/ThoughtTrace-poster.jpg
+  video: ./images/publications/ThoughtTrace-slides.mp4
+  buttons:
+  - type: paper
+    link: https://arxiv.org/abs/2605.20087
+  - type: website
+    link: https://thoughttrace-project.github.io/
+  - type: data
+    link: https://huggingface.co/datasets/SCAI-JHU/ThoughtTrace
+  - type: code
+    link: https://github.com/thoughttrace-project/thoughttrace
+  - label: slides
+    link: https://thoughttrace-project.github.io/ThoughtTrace_slides.pdf
+  tags:
+  - Theory of Mind
+  - Human-AI Cooperation
+
 - title: "Visual-Wi-Fi Navigation to Signal-Emitting Devices"
   authors:
   - Lihao Wang
@@ -201,36 +231,6 @@
     link: https://github.com/wannabeyourfriend/mind2dialogue
   - type: data
     link: https://huggingface.co/datasets/wannabeyourfriend-hf/mind2dialogue
-  tags:
-  - Theory of Mind
-  - Human-AI Cooperation
-
-- title: "ThoughtTrace: Understanding User Thoughts in Real-World LLM Interactions"
-  authors:
-  - Chuanyang Jin
-  - Binze Li
-  - Haopeng Xie
-  - Cathy Mengying Fang
-  - Tianjian Li
-  - Shayne Longpre
-  - Hongxiang Gu
-  - Maximillian Chen
-  - Tianmin Shu
-  date: '2026-05-19'
-  publisher: arXiv preprint (<span style="color:red">Best Paper Award at ICML 2026 RLxF Workshop</span>)
-  image: ./images/publications/ThoughtTrace-poster.jpg
-  video: ./images/publications/ThoughtTrace-slides.mp4
-  buttons:
-  - type: paper
-    link: https://arxiv.org/abs/2605.20087
-  - type: website
-    link: https://thoughttrace-project.github.io/
-  - type: data
-    link: https://huggingface.co/datasets/SCAI-JHU/ThoughtTrace
-  - type: code
-    link: https://github.com/thoughttrace-project/thoughttrace
-  - label: slides
-    link: https://thoughttrace-project.github.io/ThoughtTrace_slides.pdf
   tags:
   - Theory of Mind
   - Human-AI Cooperation

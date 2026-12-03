@@ -78,6 +78,27 @@
   - Embodied AI
   - Multi-Agent Cooperation
 
+- title: "JEPA-TTT: Persistent Test-Time Training of Latent World Models for Planning under Dynamics Shifts"
+  authors:
+  - Zheyuan Zhang
+  - Suyu Ye
+  - Nakul Agarwal
+  - Hossein Nourkhiz Mahjoub
+  - Ehsan Moradi Pari
+  - Daniel Khashabi
+  - Tianmin Shu
+  - Vaishnav Tadiparthi
+  date: '2026-09-30'
+  publisher: arXiv preprint
+  image: https://jepa-ttt.github.io/static/images/teaser.png
+  buttons:
+  - type: paper
+    link: https://arxiv.org/abs/2610.00722
+  - type: website
+    link: https://jepa-ttt.github.io/
+  tags:
+  - Embodied AI
+
 - title: "CogGym: Towards Large-Scale Comparative Evaluation of Human and Machine Cognition"
   authors:
   - Lance Ying
@@ -180,6 +201,36 @@
     link: https://github.com/wannabeyourfriend/mind2dialogue
   - type: data
     link: https://huggingface.co/datasets/wannabeyourfriend-hf/mind2dialogue
+  tags:
+  - Theory of Mind
+  - Human-AI Cooperation
+
+- title: "ThoughtTrace: Understanding User Thoughts in Real-World LLM Interactions"
+  authors:
+  - Chuanyang Jin
+  - Binze Li
+  - Haopeng Xie
+  - Cathy Mengying Fang
+  - Tianjian Li
+  - Shayne Longpre
+  - Hongxiang Gu
+  - Maximillian Chen
+  - Tianmin Shu
+  date: '2026-05-19'
+  publisher: arXiv preprint (<span style="color:red">Best Paper Award at ICML 2026 RLxF Workshop</span>)
+  image: ./images/publications/ThoughtTrace-poster.jpg
+  video: ./images/publications/ThoughtTrace-slides.mp4
+  buttons:
+  - type: paper
+    link: https://arxiv.org/abs/2605.20087
+  - type: website
+    link: https://thoughttrace-project.github.io/
+  - type: data
+    link: https://huggingface.co/datasets/SCAI-JHU/ThoughtTrace
+  - type: code
+    link: https://github.com/thoughttrace-project/thoughttrace
+  - label: slides
+    link: https://thoughttrace-project.github.io/ThoughtTrace_slides.pdf
   tags:
   - Theory of Mind
   - Human-AI Cooperation
@@ -336,27 +387,6 @@
   tags:
   - Embodied AI
 
-- title: "JEPA-TTT: Persistent Test-Time Training of Latent World Models for Planning under Dynamics Shifts"
-  authors:
-  - Zheyuan Zhang
-  - Suyu Ye
-  - Nakul Agarwal
-  - Hossein Nourkhiz Mahjoub
-  - Ehsan Moradi Pari
-  - Daniel Khashabi
-  - Tianmin Shu
-  - Vaishnav Tadiparthi
-  date: '2026-12-06'
-  publisher: World Models in Physical AI Workshop at NeurIPS 2026
-  image: https://jepa-ttt.github.io/static/images/teaser.png
-  buttons:
-  - type: paper
-    link: https://arxiv.org/abs/2610.00722
-  - type: website
-    link: https://jepa-ttt.github.io/
-  tags:
-  - Embodied AI
-
 - title: "Tell Me What I Need to Know: Faithful and Pragmatic Explanations"
   authors:
   - Wei-Po Wang
@@ -436,36 +466,6 @@
   tags:
   - Theory of Mind
   - Social Cognition
-
-- title: "ThoughtTrace: Understanding User Thoughts in Real-World LLM Interactions"
-  authors:
-  - Chuanyang Jin
-  - Binze Li
-  - Haopeng Xie
-  - Cathy Mengying Fang
-  - Tianjian Li
-  - Shayne Longpre
-  - Hongxiang Gu
-  - Maximillian Chen
-  - Tianmin Shu
-  date: '2026-07-06'
-  publisher: RLxF Workshop at ICML 2026 (<span style="color:red">Best Paper Award</span>)
-  image: ./images/publications/ThoughtTrace-poster.jpg
-  video: ./images/publications/ThoughtTrace-slides.mp4
-  buttons:
-  - type: paper
-    link: https://arxiv.org/abs/2605.20087
-  - type: website
-    link: https://thoughttrace-project.github.io/
-  - type: data
-    link: https://huggingface.co/datasets/SCAI-JHU/ThoughtTrace
-  - type: code
-    link: https://github.com/thoughttrace-project/thoughttrace
-  - label: slides
-    link: https://thoughttrace-project.github.io/ThoughtTrace_slides.pdf
-  tags:
-  - Theory of Mind
-  - Human-AI Cooperation
 
 - title: "MindZero: Learning Online Mental Reasoning With Zero Annotations"
   authors:

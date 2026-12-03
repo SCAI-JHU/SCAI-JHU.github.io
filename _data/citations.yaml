@@ -250,7 +250,7 @@
   - Jianwen Xie
   - Ayush Tewari
   - Tianmin Shu
-  date: '2026-05-12'
+  date: '2026-11-02'
   publisher: arXiv preprint
   image: ./images/publications/3D-Belief-poster.jpg
   video: ./images/publications/3D-Belief.mp4
@@ -394,7 +394,7 @@
   - Paul Yi
   - Tianmin Shu
   - Jeremias Sulam
-  date: '2026-11-06'
+  date: '2026-09-17'
   publisher: TMLR 2026
   image: ./images/publications/TellMeWhatINeed.jpg
   buttons:
@@ -475,7 +475,7 @@
   - Yichao Zhou\*
   - Zhining Zhang
   - Tianmin Shu
-  date: '2026-07-06'
+  date: '2026-11-03'
   publisher: ICML 2026
   image: ./images/highlights/MindZero.png
   buttons:
@@ -568,7 +568,7 @@
   - Stefanie Tellex
   - Joshua B Tenenbaum
   - Tianmin Shu
-  date: '2026-06-01'
+  date: '2026-10-31'
   publisher: ICRA 2026
   image: ./images/highlights/SIFToM.jpg
   buttons:
@@ -602,7 +602,7 @@
   - Alan Yuille
   - Yilun Du
   - Jieneng Chen
-  date: '2026-04-23'
+  date: '2026-11-01'
   publisher: ICLR 2026 (<span style="color:red">Oral</span>)
   image: https://world-in-world.github.io/media/overview.png
   buttons:

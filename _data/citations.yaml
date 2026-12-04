@@ -1,3 +1,28 @@
+- title: "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence"
+  authors:
+  - Han Yin
+  - Yining Hong
+  - Jiageng Liu
+  - Jieneng Chen
+  - Ruohan Zhang
+  - Manling Li
+  - Li Fei-Fei
+  - Jiajun Wu
+  - Tianmin Shu
+  - Leonidas Guibas
+  - Yejin Choi
+  date: '2026-12-02'
+  publisher: arXiv preprint
+  image: ./images/publications/SpatialToM.jpg
+  buttons:
+  - type: paper
+    link: https://arxiv.org/abs/2611.36849
+  - type: website
+    link: https://spatialtom-bench.github.io/
+  tags:
+  - Theory of Mind
+  - Embodied AI
+
 - title: "AfterMath: Predicting 3D World Motion from Human and Robot Actions"
   authors:
   - Suyu Ye\*
@@ -15,6 +40,27 @@
     link: https://github.com/aftermathwm/AfterMath
   - type: models
     link: https://huggingface.co/MichaelYe/aftermath
+  tags:
+  - Embodied AI
+
+- title: "SpatialProbe: Diagnosing Internal 3D Representations of Vision-Language Models for Fine-Grained Spatial Reasoning"
+  authors:
+  - Jingwen Yang
+  - Yifan Yin
+  - Jianwen Xie
+  - Tianmin Shu
+  date: '2026-11-29'
+  publisher: arXiv preprint
+  image: ./images/publications/SpatialProbe.jpg
+  buttons:
+  - type: paper
+    link: https://arxiv.org/abs/2611.39740
+  - type: website
+    link: https://bi8bo001.github.io/spatialprobe-website/
+  - type: code
+    link: https://github.com/Bi8bo001/SpatialProbe
+  - type: data
+    link: https://huggingface.co/datasets/bibabooo/SpatialProbe-Bench
   tags:
   - Embodied AI
 
@@ -1277,7 +1323,7 @@
   - Boris Katz
   - Andrei Barbu
   date: '2022-05-10'
-  publisher: ICRA 2022 (<span style="color:red">Excellent Paper Award at IROS Cognitive and Social Aspects of Human Multi-Robot Interaction Workshop, 2022</span>)
+  publisher: ICRA 2022 (<span style="color:red">Excellent Paper Award</span> at IROS Cognitive and Social Aspects of Human Multi-Robot Interaction Workshop, 2022)
   image: https://www.tshu.io/images/rich_smdp.png
   buttons:
   - type: paper
@@ -1346,7 +1392,7 @@
   - Antonio Torralba
   - Andrei Barbu
   date: '2021-06-20'
-  publisher: ICLR 2021 (<span style="color:red">Best Paper Award at NeurIPS Cooperative AI Workshop, 2020</span>)
+  publisher: ICLR 2021 (<span style="color:red">Best Paper Award</span> at NeurIPS Cooperative AI Workshop, 2020)
   image: https://www.tshu.io/images/cover_fig_wah.png
   buttons:
   - type: paper
@@ -1368,7 +1414,7 @@
   - Andrei Barbu
   - Joshua B. Tenenbaum
   date: '2021-02-20'
-  publisher: AAAI 2021 (<span style="color:red">Best Paper Award at NeurIPS Shared Visual Representations in Human and Machine Intelligence Workshop, 2020</span>)
+  publisher: AAAI 2021 (<span style="color:red">Best Paper Award</span> at NeurIPS Shared Visual Representations in Human and Machine Intelligence Workshop, 2020)
   image: https://www.tshu.io/PHASE/phase_competing.gif
   buttons:
   - type: paper

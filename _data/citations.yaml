@@ -313,25 +313,6 @@
   tags:
   - Embodied AI
 
-- title: "Grounding Social Perception in Intuitive Physics"
-  authors:
-  - Lance Ying\*
-  - Aydan Y. Huang\*
-  - Aviv Netanyahu\*
-  - Andrei Barbu
-  - Boris Katz
-  - Joshua B. Tenenbaum
-  - Tianmin Shu
-  date: '2026-03-28'
-  publisher: arXiv preprint
-  image: ./images/publications/SIMPLE.jpg
-  buttons:
-  - type: paper
-    link: https://arxiv.org/abs/2603.27410
-  tags:
-  - Social Cognition
-  - Embodied AI
-
 - title: "Safe and Interpretable Multimodal Path Planning for Multi-Agent Cooperation"
   authors:
   - Haojun Shi\*
@@ -370,22 +351,6 @@
   tags:
   - Social Cognition
 
-- title: "Position: Foundation Models Need Digital Twin Representations"
-  authors:
-  - Yiqing Shen
-  - Hao Ding
-  - Lalithkumar Seenivasan
-  - Tianmin Shu
-  - Mathias Unberath
-  date: '2025-05-01'
-  publisher: arXiv preprint
-  image: ./images/publications/DigitalTwin.jpg
-  buttons:
-  - type: paper
-    link: https://arxiv.org/abs/2505.03798
-  tags:
-  - Embodied AI
-
 - title: "On Benchmarking Human-Like Intelligence in Machines"
   authors:
   - Lance Ying
@@ -408,6 +373,41 @@
 
 
 # Publicaions
+
+- title: "People Integrate Physical Simulation in Social Perception: A Computational Model"
+  authors:
+  - Lance Ying\*
+  - Aydan Y. Huang\*
+  - Aviv Netanyahu\*
+  - Andrei Barbu
+  - Boris Katz
+  - Joshua B. Tenenbaum
+  - Tianmin Shu
+  date: '2026-12-07'
+  publisher: PNAS
+  image: ./images/publications/SIMPLE.jpg
+  buttons:
+  - type: paper
+    link: https://www.pnas.org/doi/10.1073/pnas.2538058123
+  tags:
+  - Social Cognition
+  - Theory of Mind
+
+- title: "Foundation Models Need Digital Twin Representations"
+  authors:
+  - Yiqing Shen
+  - Hao Ding
+  - Lalithkumar Seenivasan
+  - Tianmin Shu
+  - Mathias Unberath
+  date: '2026-01-01'
+  publisher: Communications AI & Computing
+  image: ./images/publications/DigitalTwin.jpg
+  buttons:
+  - type: paper
+    link: https://www.nature.com/articles/s44488-026-00028-6
+  tags:
+  - Embodied AI
 
 - title: "AgentOdyssey: Open-Ended Long-Horizon Text Game Generation for Test-Time Continual Learning Agents"
   authors:
@@ -689,7 +689,7 @@
   - Burhan Sadiq
   - Tianmin Shu
   - Chien-Ming Huang
-  date: '2026-01-01'
+  date: '2026-01-02'
   publisher: TMLR 2026
   image: ./images/publications/AugmentedVLM.png
   buttons:

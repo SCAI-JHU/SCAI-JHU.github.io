@@ -117,6 +117,23 @@
   - Theory of Mind
   - Human-AI Cooperation
 
+- title: "Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation"
+  authors:
+  - Lihao Wang
+  - Jienan Chen
+  - Yunze Xiao
+  - Zihan Wang
+  - Tianmin Shu
+  - Renjie Zhao
+  date: '2026-10-09'
+  publisher: arXiv preprint
+  image: ./images/publications/WiLingoNav.jpg
+  buttons:
+  - type: paper
+    link: https://arxiv.org/abs/2612.09771
+  tags:
+  - Embodied AI
+
 - title: "Visual-Wi-Fi Navigation to Signal-Emitting Devices"
   authors:
   - Lihao Wang
@@ -335,22 +352,6 @@
   - Embodied AI
   - Human-AI Cooperation
 
-- title: "Bottom-up and generative computations uniquely explain neural responses across the social brain"
-  authors:
-  - Manasi Malik
-  - Minjae Kim
-  - Tianmin Shu
-  - Shari Liu
-  - Leyla Isik
-  date: '2026-02-20'
-  publisher: bioRxiv preprint
-  image: ./images/publications/Bottom-up.jpg
-  buttons:
-  - type: paper
-    link: https://www.biorxiv.org/content/10.64898/2026.02.20.707082v2
-  tags:
-  - Social Cognition
-
 - title: "On Benchmarking Human-Like Intelligence in Machines"
   authors:
   - Lance Ying
@@ -374,6 +375,24 @@
 
 # Publicaions
 
+- title: "Sync or Sink: Conversational Pace Matching for Human-Robot Collaboration"
+  authors:
+  - Yifan Yin\*
+  - Binze Li\*
+  - Shiye Cao\*
+  - Katherine M. Guerrerio
+  - Seokhyun Baek
+  - Tianmin Shu
+  - Chien-Ming Huang
+  date: '2027-03-01'
+  publisher: HRI 2027
+  image: ./images/publications/SyncOrSink.jpg
+  buttons:
+  - type: paper
+    link: https://arxiv.org/abs/2612.12466
+  tags:
+  - Human-AI Cooperation
+
 - title: "People Integrate Physical Simulation in Social Perception: A Computational Model"
   authors:
   - Lance Ying\*
@@ -383,7 +402,7 @@
   - Boris Katz
   - Joshua B. Tenenbaum
   - Tianmin Shu
-  date: '2026-12-07'
+  date: '2026-12-08'
   publisher: PNAS
   image: ./images/publications/SIMPLE.jpg
   buttons:
@@ -392,6 +411,22 @@
   tags:
   - Social Cognition
   - Theory of Mind
+
+- title: "Bottom-up and generative computations uniquely explain neural responses across distinct social brain regions"
+  authors:
+  - Manasi Malik
+  - Minjae Kim
+  - Tianmin Shu
+  - Shari Liu
+  - Leyla Isik
+  date: '2026-11-01'
+  publisher: PNAS
+  image: ./images/publications/Bottom-up.jpg
+  buttons:
+  - type: paper
+    link: https://www.pnas.org/doi/10.1073/pnas.2538046123
+  tags:
+  - Social Cognition
 
 - title: "Foundation Models Need Digital Twin Representations"
   authors:
@@ -615,7 +650,7 @@
   - Stefanie Tellex
   - Joshua B Tenenbaum
   - Tianmin Shu
-  date: '2026-10-31'
+  date: '2026-10-30'
   publisher: ICRA 2026
   image: ./images/highlights/SIFToM.jpg
   buttons:
@@ -649,7 +684,7 @@
   - Alan Yuille
   - Yilun Du
   - Jieneng Chen
-  date: '2026-11-01'
+  date: '2026-10-31'
   publisher: ICLR 2026 (<span style="color:red">Oral</span>)
   image: https://world-in-world.github.io/media/overview.png
   buttons:
